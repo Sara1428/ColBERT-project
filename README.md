@@ -75,7 +75,7 @@ python scripts/data.py trec-car
 Use `data/trec-car/collections.tsv`, `queries.test.tsv`, and `qrels.test.tsv`
 when indexing and evaluating that dataset for TREC CAR.
 
-# Task 2 — Indexing Documents into a Vector DB
+# Indexing Documents into a Vector DB
 
 Implements the paper's offline indexing (§3.4): the BERT document encoder
 `f_D` is run once over the collection, producing one `m`-dim embedding per
@@ -125,7 +125,7 @@ With the virtualenv activated and from the repo root:
 ```bash
 make
 ```
-# Task 3 :  Reproducing evaluation on Test Dataset
+# Reproducing evaluation on Test Dataset
 ## Instructions to Run
 ### First Testing the Retrieval Pipeline
 
